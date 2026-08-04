@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="980" height="540" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">DeepResearch 系统架构全景</text>
+  <text x="490" y="58" text-anchor="middle" font-size="13" fill="#64748b">完全前后端分离：前端展示 · API 网关路由鉴权 · 业务逻辑编排多智能体 · 三层存储</text>
+
+  <!-- 前端 -->
+  <rect x="300" y="78" width="380" height="58" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="490" y="102" text-anchor="middle" font-size="14" font-weight="800" fill="#1e40af">前端（React + TS + Ant Design + ECharts）</text>
+  <text x="490" y="123" text-anchor="middle" font-size="11.5" fill="#334155">Markdown 渲染报告 · SSE 实时进度 · 图表可视化</text>
+
+  <line x1="490" y1="136" x2="490" y2="152" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- API 网关 -->
+  <rect x="300" y="154" width="380" height="52" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="490" y="178" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">API 网关层</text>
+  <text x="490" y="197" text-anchor="middle" font-size="11.5" fill="#64748b">路由分发 · 鉴权 · research 路由</text>
+
+  <line x1="490" y1="206" x2="490" y2="222" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 业务逻辑层 -->
+  <rect x="190" y="224" width="600" height="70" rx="12" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="490" y="250" text-anchor="middle" font-size="14" font-weight="800" fill="#b45309">业务逻辑层（核心 · service/deepresearch_v2）</text>
+  <text x="490" y="272" text-anchor="middle" font-size="11.5" fill="#334155">调研报告逻辑编排 + LangGraph 状态机 + 六子智能体协同 + SSE 推送</text>
+
+  <!-- 辅助服务 -->
+  <rect x="820" y="232" width="150" height="54" rx="10" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="895" y="254" text-anchor="middle" font-size="12.5" font-weight="700" fill="#6d28d9">辅助服务</text>
+  <text x="895" y="273" text-anchor="middle" font-size="10.5" fill="#64748b">Text-to-SQL · 新闻 · 知识库</text>
+  <line x1="790" y1="259" x2="818" y2="259" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <line x1="490" y1="294" x2="490" y2="312" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 数据存储层 -->
+  <text x="490" y="334" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">数据存储层（三层储存架构）</text>
+  <rect x="90" y="346" width="240" height="120" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="210" y="376" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0369a1">PostgreSQL</text>
+  <text x="210" y="398" text-anchor="middle" font-size="11" fill="#334155">用户鉴权表 · 会话</text>
+  <text x="210" y="416" text-anchor="middle" font-size="11" fill="#334155">对话历史 · 行业资讯</text>
+  <text x="210" y="438" text-anchor="middle" font-size="10.5" fill="#64748b">原生 JSONB · 全文检索</text>
+  <text x="210" y="456" text-anchor="middle" font-size="10.5" fill="#64748b">12 张表精巧设计</text>
+
+  <rect x="370" y="346" width="240" height="120" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="490" y="376" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e40af">Milvus 向量库</text>
+  <text x="490" y="398" text-anchor="middle" font-size="11" fill="#334155">知识库向量</text>
+  <text x="490" y="416" text-anchor="middle" font-size="11" fill="#334155">混合检索（dense+sparse）</text>
+  <text x="490" y="438" text-anchor="middle" font-size="10.5" fill="#64748b">支持云服务 / 本地</text>
+  <text x="490" y="456" text-anchor="middle" font-size="10.5" fill="#64748b">GPU 加速</text>
+
+  <rect x="650" y="346" width="240" height="120" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="770" y="376" text-anchor="middle" font-size="13.5" font-weight="800" fill="#15803d">Redis 缓存</text>
+  <text x="770" y="398" text-anchor="middle" font-size="11" fill="#334155">短时记忆 · 状态</text>
+  <text x="770" y="416" text-anchor="middle" font-size="11" fill="#334155">SSE 进度缓冲</text>
+  <text x="770" y="438" text-anchor="middle" font-size="10.5" fill="#64748b">检查点缓存</text>
+  <text x="770" y="456" text-anchor="middle" font-size="10.5" fill="#64748b">跨容器同网络访问</text>
+
+  <!-- 技术选型 chips -->
+  <g font-size="11" fill="#475569">
+    <rect x="90" y="486" width="120" height="30" rx="15" fill="#e2e8f0"/><text x="150" y="505" text-anchor="middle">LangGraph 状态机</text>
+    <rect x="222" y="486" width="120" height="30" rx="15" fill="#e2e8f0"/><text x="282" y="505" text-anchor="middle">FastAPI 异步</text>
+    <rect x="354" y="486" width="120" height="30" rx="15" fill="#e2e8f0"/><text x="414" y="505" text-anchor="middle">DeepSeek / 千问</text>
+    <rect x="486" y="486" width="120" height="30" rx="15" fill="#e2e8f0"/><text x="546" y="505" text-anchor="middle">SSE 流式</text>
+    <rect x="618" y="486" width="120" height="30" rx="15" fill="#e2e8f0"/><text x="678" y="505" text-anchor="middle">Docker Compose</text>
+    <rect x="750" y="486" width="140" height="30" rx="15" fill="#e2e8f0"/><text x="820" y="505" text-anchor="middle">ECharts 图表</text>
+  </g>
+</svg>

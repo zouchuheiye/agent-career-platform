@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ar7" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="980" height="500" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">RAG 简历核心：两阶段三模块 + 鹊桥相会</text>
+  <text x="490" y="58" text-anchor="middle" font-size="13" fill="#64748b">用户 query（牛郎）与知识 chunk（织女）要精准匹配；所有优化都落在"检索准 + 答得准"</text>
+
+  <!-- 鹊桥相会 -->
+  <rect x="70" y="80" width="200" height="62" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="170" y="104" text-anchor="middle" font-size="13" font-weight="800" fill="#1e40af">用户 Query（牛郎）</text>
+  <text x="170" y="124" text-anchor="middle" font-size="11" fill="#334155">表达清晰 / 意图明确</text>
+
+  <rect x="710" y="80" width="200" height="62" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="810" y="104" text-anchor="middle" font-size="13" font-weight="800" fill="#b45309">知识 Chunk（织女）</text>
+  <text x="810" y="124" text-anchor="middle" font-size="11" fill="#334155">解析清晰 / 结构化</text>
+
+  <rect x="380" y="86" width="220" height="50" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="490" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">鹊桥匹配（算法优）</text>
+  <text x="490" y="126" text-anchor="middle" font-size="11" fill="#64748b">三层都优才能正确召回</text>
+  <line x1="270" y1="111" x2="378" y2="111" stroke="#64748b" stroke-width="2" marker-end="url(#ar7)"/>
+  <line x1="602" y1="111" x2="710" y2="111" stroke="#64748b" stroke-width="2" marker-end="url(#ar7)"/>
+
+  <!-- 两阶段 -->
+  <text x="490" y="186" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0f172a">两阶段</text>
+  <rect x="70" y="198" width="400" height="120" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="270" y="222" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0369a1">① 离线文档解析阶段</text>
+  <text x="270" y="246" text-anchor="middle" font-size="11" fill="#334155">文档解析 → chunk 切分 → embedding → 存储</text>
+  <text x="270" y="268" text-anchor="middle" font-size="11" fill="#334155">本质：非结构化→结构化自动化管道（data agent）</text>
+  <text x="270" y="290" text-anchor="middle" font-size="10.5" fill="#64748b">MinerU 魔改 / API / SQL / JSON / FAQ 多源接入</text>
+  <text x="270" y="308" text-anchor="middle" font-size="10.5" fill="#64748b">metadata 弱结构化抽取 → 先过滤再检索</text>
+
+  <rect x="510" y="198" width="400" height="120" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="710" y="222" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1e40af">② 在线检索召回阶段</text>
+  <text x="710" y="246" text-anchor="middle" font-size="11" fill="#334155">query 优化 → 混合检索 → rerank → 增强生成</text>
+  <text x="710" y="268" text-anchor="middle" font-size="11" fill="#334155">query：重写 / 扩展 / 意图识别 / HYDE</text>
+  <text x="710" y="290" text-anchor="middle" font-size="10.5" fill="#64748b">动态混合检索权重；rerank 提 MRR（Top30-50）</text>
+  <text x="710" y="308" text-anchor="middle" font-size="10.5" fill="#64748b">答不准→质检模型兜底</text>
+
+  <!-- 三模块 -->
+  <text x="490" y="346" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0f172a">三模块（贯穿两阶段）</text>
+  <rect x="60" y="358" width="280" height="56" rx="10" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="200" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">文档解析模块</text>
+  <text x="200" y="400" text-anchor="middle" font-size="11" fill="#64748b">数据清洗 / 分块 / metadata</text>
+  <rect x="350" y="358" width="280" height="56" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="490" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">检索查询模块</text>
+  <text x="490" y="400" text-anchor="middle" font-size="11" fill="#64748b">query 优化 / 混合检索</text>
+  <rect x="640" y="358" width="280" height="56" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="780" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">增强生成模块</text>
+  <text x="780" y="400" text-anchor="middle" font-size="11" fill="#64748b">质检模型</text>
+
+  <text x="490" y="446" text-anchor="middle" font-size="12.5" font-weight="800" fill="#16a34a">量化指标：Recall@K（检索准）+ 端到端回答准确率（答得准）</text>
+</svg>

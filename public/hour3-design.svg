@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrLoop" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#db2777"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="520" fill="#f8fafc"/>
+  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Agent 系统设计三形态（决策核心）</text>
+
+  <!-- 形态一：Prompt Chain -->
+  <rect x="30" y="60" width="290" height="420" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="175" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#14532d">① Simple Workflow</text>
+  <text x="175" y="110" text-anchor="middle" font-size="13" fill="#16a34a">Prompt Chain（提示词链）</text>
+  <rect x="70" y="140" width="210" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="175" y="168" text-anchor="middle" font-size="13" fill="#14532d">Step1 主题分析</text>
+  <rect x="70" y="206" width="210" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="175" y="234" text-anchor="middle" font-size="13" fill="#14532d">Step2 大纲生成</text>
+  <rect x="70" y="272" width="210" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="175" y="300" text-anchor="middle" font-size="13" fill="#14532d">Step3 内容撰写</text>
+  <rect x="70" y="338" width="210" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="175" y="366" text-anchor="middle" font-size="13" fill="#14532d">Step4 SEO 优化</text>
+  <text x="175" y="410" text-anchor="middle" font-size="11" fill="#64748b">上一步输出 = 下一步输入</text>
+  <text x="175" y="430" text-anchor="middle" font-size="11" fill="#64748b">用时间换效果</text>
+  <text x="175" y="458" text-anchor="middle" font-size="11" fill="#64748b">适用：流程固定的生成</text>
+  <line x1="175" y1="186" x2="175" y2="204" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="175" y1="252" x2="175" y2="270" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="175" y1="318" x2="175" y2="336" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- 形态二：React + Reflection -->
+  <rect x="345" y="60" width="290" height="420" rx="12" fill="#ffffff" stroke="#db2777" stroke-width="1.5"/>
+  <text x="490" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#9d174d">② React + Reflection</text>
+  <text x="490" y="110" text-anchor="middle" font-size="13" fill="#db2777">思考 → 行动 → 观察 → 反思</text>
+  <circle cx="490" cy="165" r="30" fill="#fce7f3" stroke="#db2777"/>
+  <text x="490" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#9d174d">Plan</text>
+  <circle cx="490" cy="245" r="30" fill="#fce7f3" stroke="#db2777"/>
+  <text x="490" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#9d174d">Act</text>
+  <circle cx="490" cy="325" r="30" fill="#fce7f3" stroke="#db2777"/>
+  <text x="490" y="330" text-anchor="middle" font-size="12" font-weight="700" fill="#9d174d">Observe</text>
+  <circle cx="490" cy="405" r="30" fill="#fce7f3" stroke="#db2777"/>
+  <text x="490" y="410" text-anchor="middle" font-size="11" font-weight="700" fill="#9d174d">Reflect</text>
+  <line x1="490" y1="195" x2="490" y2="213" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="490" y1="275" x2="490" y2="293" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="490" y1="355" x2="490" y2="373" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M458,405 C 410,430 410,300 460,272" fill="none" stroke="#db2777" stroke-width="1.5" marker-end="url(#arrLoop)"/>
+  <text x="490" y="455" text-anchor="middle" font-size="11" fill="#64748b">动态决策 + 自我反思迭代</text>
+  <text x="490" y="473" text-anchor="middle" font-size="11" fill="#64748b">适用：智能客服/调试/分析</text>
+
+  <!-- 形态三：Multi-Agent -->
+  <rect x="660" y="60" width="290" height="420" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="805" y="88" text-anchor="middle" font-size="15" font-weight="800" fill="#1e40af">③ Multi-Agent</text>
+  <text x="805" y="110" text-anchor="middle" font-size="13" fill="#2563eb">Orchestrator + Workers</text>
+  <rect x="700" y="138" width="210" height="44" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="805" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">调度器 任务拆解</text>
+  <rect x="700" y="200" width="95" height="40" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="747" y="225" text-anchor="middle" font-size="12" fill="#1e40af">W1</text>
+  <rect x="815" y="200" width="95" height="40" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="862" y="225" text-anchor="middle" font-size="12" fill="#1e40af">W2</text>
+  <rect x="700" y="252" width="95" height="40" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="747" y="277" text-anchor="middle" font-size="12" fill="#1e40af">W3</text>
+  <rect x="815" y="252" width="95" height="40" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="862" y="277" text-anchor="middle" font-size="12" fill="#1e40af">…</text>
+  <rect x="700" y="312" width="210" height="40" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="805" y="337" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">汇总 + 质检</text>
+  <rect x="700" y="368" width="210" height="40" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="805" y="393" text-anchor="middle" font-size="12" fill="#14532d">不通过→再拆解迭代</text>
+  <line x1="805" y1="182" x2="747" y2="198" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="805" y1="182" x2="862" y2="198" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="805" y1="352" x2="805" y2="366" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="805" y1="408" x2="805" y2="430" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="805" y="455" text-anchor="middle" font-size="11" fill="#64748b">并行/串行 + 质检阈值</text>
+  <text x="805" y="473" text-anchor="middle" font-size="11" fill="#64748b">适用：DeepResearch 级</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="560" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">单体 Agent 架构  vs  多 Agent（Multi-Agent）架构</text>
+
+  <!-- ============ 左：单体 Agent ============ -->
+  <text x="245" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a">① 单体 Agent</text>
+
+  <!-- 工作流层 -->
+  <rect x="60" y="78" width="370" height="70" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="245" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">工作流层（Plan / Act / Reflect）</text>
+  <text x="245" y="132" text-anchor="middle" font-size="12" fill="#14532d">驱动整个系统，决定调哪些工具</text>
+
+  <!-- 工具层 -->
+  <rect x="60" y="178" width="370" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="245" y="208" text-anchor="middle" font-size="15" font-weight="700" fill="#1e40af">工具层（Tools）</text>
+  <text x="245" y="232" text-anchor="middle" font-size="12" fill="#1e40af">API / 函数 / 数据库 / 检索</text>
+
+  <!-- 记忆层 -->
+  <rect x="60" y="278" width="370" height="92" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="245" y="306" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">记忆层（Memory）</text>
+  <text x="80" y="330" font-size="12" fill="#475569">• 短期记忆：上下文窗口</text>
+  <text x="80" y="352" font-size="12" fill="#475569">• 长期记忆：用户画像 / 向量库</text>
+
+  <line x1="245" y1="148" x2="245" y2="178" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="245" y1="248" x2="245" y2="278" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <text x="245" y="408" text-anchor="middle" font-size="12" font-style="italic" fill="#64748b">局限：上下文窗口有限、注意力分散、误差累积</text>
+
+  <!-- ============ 右：Multi-Agent ============ -->
+  <text x="735" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#db2777">② 多 Agent（分治 + 压缩）</text>
+
+  <!-- 调度层 -->
+  <rect x="540" y="78" width="390" height="70" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>
+  <text x="735" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#9d174d">调度层（Orchestrator）</text>
+  <text x="735" y="132" text-anchor="middle" font-size="12" fill="#9d174d">任务拆解、决定用哪些 Agent、汇总质检</text>
+
+  <!-- 执行层：多个单体 Agent -->
+  <rect x="540" y="178" width="390" height="118" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="735" y="202" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">执行层（Workers）</text>
+  <rect x="558" y="214" width="80" height="34" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="598" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">Agent 1</text>
+  <rect x="650" y="214" width="80" height="34" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="690" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">Agent 2</text>
+  <rect x="742" y="214" width="80" height="34" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="782" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#14532d">Agent 3</text>
+  <rect x="558" y="256" width="176" height="30" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="646" y="276" text-anchor="middle" font-size="12" fill="#475569">…… 每个都是独立的单体 Agent</text>
+  <text x="735" y="300" text-anchor="middle" font-size="11" fill="#14532d">共享工具集，专注自己的子任务</text>
+
+  <!-- 共享层 -->
+  <rect x="540" y="316" width="390" height="72" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="735" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">共享层（Shared Memory）</text>
+  <text x="735" y="366" text-anchor="middle" font-size="12" fill="#475569">共有记忆 / 向量库 / 中间输出</text>
+
+  <line x1="735" y1="148" x2="735" y2="178" stroke="#db2777" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="735" y1="296" x2="735" y2="316" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <text x="735" y="418" text-anchor="middle" font-size="12" font-style="italic" fill="#64748b">上下文隔离、容错强、可并行做深度/广度优先搜索</text>
+
+  <!-- 底部套壳示例 -->
+  <rect x="60" y="452" width="870" height="80" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="80" y="478" font-size="13" font-weight="700" fill="#92400e">套壳到 DeepResearch——以「生成电动车市场深度分析报告」为例：</text>
+  <text x="80" y="502" font-size="12" fill="#78350f">规划 Agent 定研究大纲 → 分发多个研究 Worker 搜集资料 → 数据 Worker 清洗建模 → 报告 Worker 汇总成稿。</text>
+  <text x="80" y="522" font-size="12" fill="#78350f">各 Worker 共享行业资料层（共享记忆），通过共享记忆实现协作。</text>
+</svg>

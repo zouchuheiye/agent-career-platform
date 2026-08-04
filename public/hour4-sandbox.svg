@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" width="980" height="480" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="980" height="480" fill="#f8fafc"/>
+  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">代码解释器：给 Agent 装上「数据分析 + 画图」的手</text>
+  <text x="490" y="54" text-anchor="middle" font-size="13" fill="#64748b">大模型本身不会执行代码——沙箱让它安全跑 Python，把图表/计算结果交回大模型</text>
+
+  <!-- main chain -->
+  <rect x="40" y="100" width="150" height="56" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="115" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">① 用户请求</text>
+  <text x="115" y="144" text-anchor="middle" font-size="11" fill="#1e40af">"画去化率走势"</text>
+
+  <rect x="220" y="100" width="150" height="56" rx="11" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="295" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#b45309">② LLM 生成代码</text>
+  <text x="295" y="144" text-anchor="middle" font-size="11" fill="#b45309">pandas/matplotlib</text>
+
+  <rect x="400" y="100" width="160" height="56" rx="11" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="480" y="120" text-anchor="middle" font-size="12.5" font-weight="800" fill="#b91c1c">③ 安全检查</text>
+  <text x="480" y="140" text-anchor="middle" font-size="11" fill="#b91c1c">禁删库/读文件/</text>
+  <text x="480" y="154" text-anchor="middle" font-size="11" fill="#b91c1c">网络等危险操作</text>
+
+  <rect x="592" y="100" width="150" height="56" rx="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="667" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#6d28d9">④ 预处理</text>
+  <text x="667" y="144" text-anchor="middle" font-size="11" fill="#6d28d9">去冗余 import</text>
+
+  <rect x="772" y="100" width="168" height="56" rx="11" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="856" y="120" text-anchor="middle" font-size="12.5" font-weight="800" fill="#15803d">⑤ 安全沙箱执行</text>
+  <text x="856" y="140" text-anchor="middle" font-size="11" fill="#15803d">预载库+隔离环境</text>
+  <text x="856" y="154" text-anchor="middle" font-size="11" fill="#15803d">捕获 stdout/图</text>
+
+  <line x1="190" y1="128" x2="220" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="370" y1="128" x2="400" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="560" y1="128" x2="592" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="742" y1="128" x2="772" y2="128" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+
+  <!-- output -->
+  <rect x="772" y="190" width="168" height="60" rx="11" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="856" y="214" text-anchor="middle" font-size="12.5" font-weight="800" fill="#15803d">⑥ 输出</text>
+  <text x="856" y="234" text-anchor="middle" font-size="11" fill="#15803d">图表/计算结果</text>
+  <line x1="856" y1="156" x2="856" y2="190" stroke="#16a34a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <line x1="856" y1="250" x2="856" y2="300" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="740" y="300" width="232" height="54" rx="11" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="856" y="324" text-anchor="middle" font-size="12.5" font-weight="800" fill="#475569">⑦ 回大模型 → 整合答案</text>
+  <text x="856" y="344" text-anchor="middle" font-size="11" fill="#475569">文字+图一起返回用户</text>
+
+  <!-- sandbox internals -->
+  <rect x="40" y="190" width="560" height="164" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="60" y="218" font-size="13.5" font-weight="800" fill="#6d28d9">安全沙箱内部（Sandbox）</text>
+  <text x="60" y="246" font-size="12" fill="#334155">• 预加载常用库（pandas / numpy / matplotlib）减少冗余</text>
+  <text x="60" y="272" font-size="12" fill="#334155">• 内置白名单函数，可直接调用</text>
+  <text x="60" y="298" font-size="12" fill="#334155">• 黑名单：import os/files、网络、删库等危险操作 → 拒绝执行</text>
+  <text x="60" y="324" font-size="12" fill="#334155">• 用 redirect_stdout 捕获输出，沙箱隔离跑代码</text>
+  <text x="60" y="346" font-size="11.5" fill="#64748b">这也正是 Claude Code / Cursor 每次要你「确认是否执行」的实现原理</text>
+
+  <text x="490" y="420" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">所有工具组件流程几乎一致：生成查询 → 安全检查 → 执行 → 结果拼回上下文</text>
+  <text x="490" y="446" text-anchor="middle" font-size="12" fill="#64748b">和 RAG、Text-to-SQL 是同一套灵魂——工作流是灵魂，组件化是核心</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="980" height="520" fill="#f8fafc"/>
+  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Text-to-SQL：让业务人员用大白话查数据库</text>
+  <text x="490" y="54" text-anchor="middle" font-size="13" fill="#64748b">套壳 DeepResearch 行业库：把「市值最大的五只银行股」变成一条 SQL</text>
+
+  <!-- flow chain -->
+  <rect x="40" y="90" width="150" height="58" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="115" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">① 用户问句</text>
+  <text x="115" y="136" text-anchor="middle" font-size="11" fill="#1e40af">"市值最大五只银行股?"</text>
+
+  <rect x="220" y="90" width="150" height="58" rx="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="295" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#6d28d9">② schema 检索</text>
+  <text x="295" y="136" text-anchor="middle" font-size="11" fill="#6d28d9">取表头/字段含义</text>
+
+  <rect x="400" y="90" width="150" height="58" rx="11" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="475" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#b45309">③ LLM 生成 SQL</text>
+  <text x="475" y="136" text-anchor="middle" font-size="11" fill="#b45309">拼 schema+few-shot</text>
+
+  <rect x="580" y="90" width="150" height="58" rx="11" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="655" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#b91c1c">④ 校验+执行</text>
+  <text x="655" y="136" text-anchor="middle" font-size="11" fill="#b91c1c">防 DELETE/越权</text>
+
+  <rect x="760" y="90" width="180" height="58" rx="11" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="850" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#15803d">⑤ 结果→最终答案</text>
+  <text x="850" y="136" text-anchor="middle" font-size="11" fill="#15803d">回大模型说人话</text>
+
+  <line x1="190" y1="119" x2="220" y2="119" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="370" y1="119" x2="400" y2="119" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="550" y1="119" x2="580" y2="119" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="730" y1="119" x2="760" y2="119" stroke="#2563eb" stroke-width="2" marker-end="url(#arrB)"/>
+
+  <text x="490" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">为什么一定要传 schema？没有表头，模型根本不知道字段叫什么、怎么 JOIN</text>
+
+  <!-- JOIN illustration -->
+  <rect x="40" y="210" width="900" height="270" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="60" y="240" font-size="14" font-weight="800" fill="#334155">JOIN 演示：万集科技的股票代码是什么？（跨两张表）</text>
+
+  <!-- companies table -->
+  <text x="120" y="272" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">公司表 companies</text>
+  <rect x="50" y="284" width="240" height="92" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="62" y="308" font-size="12" fill="#334155">company_id | name</text>
+  <text x="62" y="330" font-size="12" fill="#334155">1 | 万集科技</text>
+  <text x="62" y="352" font-size="12" fill="#334155">2 | 金溢科技</text>
+  <text x="62" y="370" font-size="11.5" fill="#64748b">+ stock_code</text>
+
+  <!-- quotes table -->
+  <text x="440" y="272" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e40af">行情表 quotes</text>
+  <rect x="360" y="284" width="260" height="92" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="372" y="308" font-size="12" fill="#334155">stock_code | company_name</text>
+  <text x="372" y="330" font-size="12" fill="#334155">300552 | 万集科技</text>
+  <text x="372" y="352" font-size="12" fill="#334155">002869 | 金溢科技</text>
+  <text x="372" y="370" font-size="11.5" fill="#64748b">+ price(最新价)</text>
+
+  <!-- join arrow -->
+  <line x1="290" y1="330" x2="360" y2="330" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arrB)"/>
+  <text x="325" y="322" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">JOIN on stock_code</text>
+
+  <!-- result -->
+  <text x="700" y="272" text-anchor="middle" font-size="12.5" font-weight="800" fill="#15803d">结果</text>
+  <rect x="620" y="284" width="210" height="92" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="632" y="312" font-size="12" fill="#14532d">SELECT q.stock_code</text>
+  <text x="632" y="334" font-size="12" fill="#14532d">FROM companies c</text>
+  <text x="632" y="356" font-size="12" fill="#14532d">JOIN quotes q</text>
+  <text x="632" y="376" font-size="11.5" fill="#64748b">WHERE c.name='万集科技'</text>
+
+  <text x="60" y="412" font-size="12" fill="#64748b">本质：Text-to-SQL 与 RAG、工具调用是同一套逻辑——先生成查询(参数/SQL/向量) → 执行 → 拼回上下文给大模型。</text>
+  <text x="60" y="436" font-size="12" fill="#64748b">工程化痛点：100+ 张表别全塞 schema（先检索相关表）；歧义消解；安全校验；badcase 闭环迭代把准确率推到 95%+。</text>
+</svg>

@@ -1,0 +1,38 @@
+# ── Dependencies ──────────────────────────────
+node_modules/
+
+# ── Build output (regenerate with: npm run build) ──
+dist/
+dist-ssr/
+
+# ── Python ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Secrets: NEVER commit real API keys ────────
+backend/app/model_config.json
+
+# ── Generated resume exports ───────────────────
+exports/
+
+# ── External reference repo (separate upstream project,
+#    ships with its own .git — not bundled here) ──
+backend/deepreason_upstream/
+
+# ── Logs ───────────────────────────────────────
+*.log
+
+# ── OS / editor ────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── WorkBuddy project data ─────────────────────
+.workbuddy/
+
+# ── Local env files ────────────────────────────
+.env
+.env.local

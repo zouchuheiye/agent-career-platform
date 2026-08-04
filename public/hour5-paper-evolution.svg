@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 340" width="980" height="340" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="980" height="340" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">记忆系统的论文演进：从概念到工业落地</text>
+  <text x="490" y="58" text-anchor="middle" font-size="13" fill="#64748b">看懂这条线，你就知道"记忆"不是某个库的 API，而是一整套越来越清晰的设计范式</text>
+
+  <!-- timeline -->
+  <line x1="70" y1="150" x2="910" y2="150" stroke="#cbd5e1" stroke-width="3"/>
+
+  <g font-size="11.5" text-anchor="middle">
+    <!-- node 1 -->
+    <circle cx="130" cy="150" r="13" fill="#2563eb"/>
+    <text x="130" y="146" fill="#fff" font-size="11" font-weight="800">1</text>
+    <text x="130" y="102" font-weight="800" fill="#1e40af">Generative Agents</text>
+    <text x="130" y="190" fill="#334155">斯坦福小镇</text>
+    <text x="130" y="208" fill="#334155">首次提出「记忆流」</text>
+    <text x="130" y="226" fill="#334155">观察-反思-计划</text>
+
+    <!-- node 2 -->
+    <circle cx="300" cy="150" r="13" fill="#2563eb"/>
+    <text x="300" y="146" fill="#fff" font-size="11" font-weight="800">2</text>
+    <text x="300" y="102" font-weight="800" fill="#1e40af">MemGPT</text>
+    <text x="300" y="190" fill="#334155">虚拟内存分页</text>
+    <text x="300" y="208" fill="#334155">三层：系统/召回/队列</text>
+    <text x="300" y="226" fill="#334155">递归摘要+心跳</text>
+
+    <!-- node 3 -->
+    <circle cx="470" cy="150" r="13" fill="#0ea5e9"/>
+    <text x="470" y="146" fill="#fff" font-size="11" font-weight="800">3</text>
+    <text x="470" y="102" font-weight="800" fill="#0369a1">Memory Survey</text>
+    <text x="470" y="190" fill="#334155">三维八象限框架</text>
+    <text x="470" y="208" fill="#334155">写入/管理/读取</text>
+    <text x="470" y="226" fill="#334155">定义通用范式</text>
+
+    <!-- node 4 -->
+    <circle cx="640" cy="150" r="13" fill="#f59e0b"/>
+    <text x="640" y="146" fill="#fff" font-size="11" font-weight="800">4</text>
+    <text x="640" y="102" font-weight="800" fill="#b45309">MEM0</text>
+    <text x="640" y="190" fill="#334155">四种更新操作</text>
+    <text x="640" y="208" fill="#334155">ADD/UPDATE/DEL/NOP</text>
+    <text x="640" y="226" fill="#334155">异步摘要降延迟</text>
+
+    <!-- node 5 -->
+    <circle cx="800" cy="150" r="13" fill="#f59e0b"/>
+    <text x="800" y="146" fill="#fff" font-size="11" font-weight="800">5</text>
+    <text x="800" y="102" font-weight="800" fill="#b45309">Mem0g</text>
+    <text x="800" y="190" fill="#334155">图记忆 GraphRAG</text>
+    <text x="800" y="208" fill="#334155">实体抽取+多跳</text>
+    <text x="800" y="226" fill="#334155">解决多跳问题</text>
+
+    <!-- node 6 -->
+    <circle cx="900" cy="150" r="13" fill="#94a3b8"/>
+    <text x="900" y="146" fill="#fff" font-size="11" font-weight="800">6</text>
+    <text x="900" y="280" font-weight="800" fill="#64748b" transform="rotate(90 900 280)">A-mem</text>
+    <text x="900" y="300" fill="#64748b" transform="rotate(90 900 300)">标签化·了解</text>
+  </g>
+
+  <!-- connectors -->
+  <line x1="143" y1="150" x2="287" y2="150" stroke="#64748b" stroke-width="2" marker-end="url(#arr2)"/>
+  <line x1="313" y1="150" x2="457" y2="150" stroke="#64748b" stroke-width="2" marker-end="url(#arr2)"/>
+  <line x1="483" y1="150" x2="627" y2="150" stroke="#64748b" stroke-width="2" marker-end="url(#arr2)"/>
+  <line x1="653" y1="150" x2="787" y2="150" stroke="#64748b" stroke-width="2" marker-end="url(#arr2)"/>
+
+  <rect x="120" y="280" width="740" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="490" y="305" text-anchor="middle" font-size="12.5" fill="#334155">A-mem（标签化笔记）工程不稳定、耗 token，<tspan font-weight="800" fill="#b45309">目前不是主流落地方式</tspan>，了解即可</text>
+</svg>

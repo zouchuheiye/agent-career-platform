@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="460" fill="#f8fafc"/>
+  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Function Calling 单工具调用流程</text>
+
+  <!-- 主流程横向 -->
+  <!-- 用户提问 -->
+  <rect x="40" y="180" width="150" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="115" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">① 用户提问</text>
+  <text x="115" y="236" text-anchor="middle" font-size="11" fill="#64748b">"北京天气?"</text>
+
+  <!-- LLM 判断 -->
+  <rect x="245" y="180" width="160" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="325" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">② LLM 判断</text>
+  <text x="325" y="236" text-anchor="middle" font-size="11" fill="#1e40af">需要调工具?</text>
+
+  <!-- 输出 tool_calls -->
+  <rect x="455" y="180" width="160" height="80" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="535" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">③ 输出 tool_calls</text>
+  <text x="535" y="236" text-anchor="middle" font-size="11" fill="#92400e">{name, args}</text>
+
+  <!-- 执行工具 -->
+  <rect x="665" y="180" width="150" height="80" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="740" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">④ 执行工具</text>
+  <text x="740" y="236" text-anchor="middle" font-size="11" fill="#14532d">get_weather()</text>
+
+  <!-- 回填 + 二次 LLM + 回答 -->
+  <rect x="845" y="180" width="110" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="900" y="214" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">⑤ 回填</text>
+  <text x="900" y="236" text-anchor="middle" font-size="11" fill="#64748b">+ ⑥ 总结</text>
+
+  <line x1="190" y1="220" x2="240" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="405" y1="220" x2="450" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="615" y1="220" x2="660" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="815" y1="220" x2="840" y2="220" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- 关键：messages 列表滚雪球 -->
+  <rect x="40" y="320" width="910" height="110" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="60" y="346" font-size="14" font-weight="700" fill="#0f172a">核心：messages 列表像滚雪球一样不断追加（顺序不能乱）</text>
+  <text x="60" y="372" font-size="12" font-family="monospace" fill="#334155">Round 0: [user] 北京天气?</text>
+  <text x="60" y="394" font-size="12" font-family="monospace" fill="#334155">Round 1: [user] + [assistant: tool_calls=get_weather(北京)]   ← 必须先把含 tool_calls 的回复加入历史</text>
+  <text x="60" y="416" font-size="12" font-family="monospace" fill="#334155">Round 2: + [tool: 北京今天晴 22℃] → 再次请求 LLM 生成最终回答</text>
+</svg>

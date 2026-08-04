@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr3" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="980" height="500" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">多智能体协作 + 仿生记忆（项目落地）</text>
+  <text x="490" y="58" text-anchor="middle" font-size="13" fill="#64748b">CEO 动态编排 DAG，Critic 把关形成 Review Loop；记忆贯穿全程，"做梦"在后台默默整理</text>
+
+  <!-- 用户需求 -->
+  <rect x="390" y="80" width="200" height="44" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="490" y="107" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">用户复杂需求</text>
+
+  <!-- CEO -->
+  <rect x="375" y="140" width="230" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="490" y="161" text-anchor="middle" font-size="14" font-weight="800" fill="#1e40af">CEO Agent（总控）</text>
+  <text x="490" y="181" text-anchor="middle" font-size="11.5" fill="#334155">读记忆 ID 召回 → 动态编排 SOP</text>
+
+  <line x1="490" y1="124" x2="490" y2="138" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- DAG nodes -->
+  <rect x="60" y="220" width="160" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="140" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Researcher</text>
+  <text x="140" y="264" text-anchor="middle" font-size="11" fill="#64748b">调研·多跳搜索</text>
+
+  <rect x="270" y="220" width="160" height="56" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="350" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Critic</text>
+  <text x="350" y="264" text-anchor="middle" font-size="11" fill="#64748b">质量打分</text>
+
+  <rect x="480" y="220" width="160" height="56" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="560" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Analyst</text>
+  <text x="560" y="264" text-anchor="middle" font-size="11" fill="#64748b">代码/数据分析</text>
+
+  <rect x="690" y="220" width="160" height="56" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="770" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Critic</text>
+  <text x="770" y="264" text-anchor="middle" font-size="11" fill="#64748b">代码质量把关</text>
+
+  <!-- arrows DAG -->
+  <line x1="220" y1="248" x2="268" y2="248" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="430" y1="248" x2="478" y2="248" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="640" y1="248" x2="688" y2="248" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- reject loop -->
+  <path d="M350 276 C 350 320, 140 320, 140 278" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr3)"/>
+  <text x="245" y="312" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">REJECT → 打回重做</text>
+
+  <!-- final -->
+  <rect x="390" y="300" width="200" height="46" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="490" y="328" text-anchor="middle" font-size="13.5" font-weight="800" fill="#15803d">Final Output（CEO 汇总）</text>
+
+  <line x1="770" y1="276" x2="800" y2="300" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="560" y1="276" x2="490" y2="298" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- Dreaming service (side) -->
+  <rect x="700" y="380" width="250" height="100" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="825" y="406" text-anchor="middle" font-size="13.5" font-weight="800" fill="#6d28d9">Dreaming 做梦服务（离线）</text>
+  <text x="825" y="430" text-anchor="middle" font-size="11.5" fill="#334155">定时/Cron 扫描记忆</text>
+  <text x="825" y="450" text-anchor="middle" font-size="11.5" fill="#334155">聚类·去重·洞察·矛盾修正·归档</text>
+  <text x="825" y="470" text-anchor="middle" font-size="11" fill="#7c3aed">低频降权 / 高频融合成 Insight</text>
+
+  <!-- Memory pipeline (bottom) -->
+  <rect x="60" y="380" width="600" height="100" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="360" y="406" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0369a1">Memory Pipeline（记忆贯穿主流程）</text>
+  <rect x="80" y="424" width="150" height="40" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="155" y="449" text-anchor="middle" font-size="11.5" fill="#1e40af">短期 Buffer</text>
+  <rect x="255" y="424" width="150" height="40" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="330" y="449" text-anchor="middle" font-size="11.5" fill="#b45309">溢出→摘要压缩</text>
+  <rect x="430" y="424" width="150" height="40" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="505" y="449" text-anchor="middle" font-size="11.5" fill="#334155">Milvus 长期库</text>
+  <line x1="230" y1="444" x2="253" y2="444" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="405" y1="444" x2="428" y2="444" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- connectors to dreaming/memory -->
+  <line x1="490" y1="346" x2="490" y2="378" stroke="#64748b" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="660" y1="424" x2="698" y2="424" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
+</svg>

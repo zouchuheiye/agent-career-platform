@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/>
+    </marker>
+    <marker id="arrow-loop" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#ef4444"/>
+    </marker>
+    <marker id="arrow-mem" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#5b9a4a"/>
+    </marker>
+  </defs>
+
+  <text x="380" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#111827">Agent 工作流程：记忆贯穿全程</text>
+
+  <!-- 主流程节点 -->
+  <rect x="30" y="70" width="120" height="60" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="90" y="105" text-anchor="middle" font-weight="600" fill="#111827">接收任务</text>
+
+  <rect x="190" y="70" width="130" height="60" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="255" y="105" text-anchor="middle" font-weight="600" fill="#111827">分析与计划</text>
+
+  <rect x="370" y="70" width="120" height="60" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="430" y="105" text-anchor="middle" font-weight="600" fill="#111827">调用工具</text>
+
+  <rect x="550" y="70" width="130" height="60" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+  <text x="615" y="105" text-anchor="middle" font-weight="600" fill="#111827">反思和迭代</text>
+
+  <!-- 水平 arrows 1->2->3->4 -->
+  <line x1="150" y1="100" x2="188" y2="100" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="320" y1="100" x2="368" y2="100" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="490" y1="100" x2="548" y2="100" stroke="#6b7280" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- loop: 反思和迭代 -> 分析与计划 -->
+  <path d="M615,130 L615,165 L255,165 L255,132" fill="none" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="7,4" marker-end="url(#arrow-loop)"/>
+  <text x="435" y="182" text-anchor="middle" font-size="12" fill="#b91c1c">未达成目标 → 回到分析与计划</text>
+
+  <!-- 记忆贯穿模块 -->
+  <rect x="200" y="225" width="370" height="64" rx="10" fill="#e8f5e9" stroke="#5b9a4a" stroke-width="1.8"/>
+  <text x="385" y="250" text-anchor="middle" font-size="14" font-weight="700" fill="#2e6b27">记忆（短期 + 长期）</text>
+  <text x="385" y="271" text-anchor="middle" font-size="12" fill="#3f7a36">在每一步都被读写：分析与计划取上下文、调用工具后存结果、反思时更新经验</text>
+
+  <!-- 记忆到各节点双向虚线 -->
+  <line x1="300" y1="225" x2="255" y2="130" stroke="#5b9a4a" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-mem)"/>
+  <line x1="300" y1="225" x2="255" y2="130" stroke="#5b9a4a" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="385" y1="225" x2="430" y2="130" stroke="#5b9a4a" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-mem)"/>
+  <line x1="470" y1="225" x2="615" y2="130" stroke="#5b9a4a" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-mem)"/>
+</svg>

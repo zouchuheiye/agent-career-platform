@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arA" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="470" fill="#f8fafc"/>
+  <text x="500" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">Agent 简历核心：工作流是灵魂，组件化是核心</text>
+  <text x="500" y="58" text-anchor="middle" font-size="13" fill="#64748b">想清楚"人怎么做→agent 怎么替代"；定义工作流 + 每个工具组件；反思循环兜底</text>
+
+  <!-- 主链路 -->
+  <rect x="40" y="92" width="150" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="115" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">用户输入</text>
+  <text x="115" y="134" text-anchor="middle" font-size="11" fill="#64748b">需求 / 多轮</text>
+
+  <rect x="220" y="92" width="160" height="54" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="300" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">意图识别 / 清洗</text>
+  <text x="300" y="134" text-anchor="middle" font-size="11" fill="#334155">明确本轮 query</text>
+
+  <rect x="410" y="92" width="160" height="54" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="490" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">任务规划</text>
+  <text x="490" y="134" text-anchor="middle" font-size="11" fill="#334155">Plan（灵魂）</text>
+
+  <rect x="600" y="92" width="180" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="690" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">工具调用（组件）</text>
+  <text x="690" y="134" text-anchor="middle" font-size="11" fill="#64748b">搜索/代码/文本/Web</text>
+
+  <rect x="820" y="92" width="150" height="54" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="895" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">整合→LLM</text>
+  <text x="895" y="134" text-anchor="middle" font-size="11" fill="#64748b">结构化处理</text>
+
+  <line x1="190" y1="119" x2="218" y2="119" stroke="#64748b" stroke-width="2" marker-end="url(#arA)"/>
+  <line x1="380" y1="119" x2="408" y2="119" stroke="#64748b" stroke-width="2" marker-end="url(#arA)"/>
+  <line x1="570" y1="119" x2="598" y2="119" stroke="#64748b" stroke-width="2" marker-end="url(#arA)"/>
+  <line x1="780" y1="119" x2="818" y2="119" stroke="#64748b" stroke-width="2" marker-end="url(#arA)"/>
+
+  <!-- 反思循环 -->
+  <rect x="410" y="186" width="320" height="54" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="570" y="208" text-anchor="middle" font-size="13.5" font-weight="800" fill="#b91c1c">反思模型（Reflection）</text>
+  <text x="570" y="228" text-anchor="middle" font-size="11" fill="#334155">回答够不够？不够→新增 query 回到规划</text>
+  <line x1="895" y1="146" x2="895" y2="184" stroke="#64748b" stroke-width="2" marker-end="url(#arA)"/>
+  <path d="M570 240 C 570 300, 490 300, 490 148" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arA)"/>
+  <text x="420" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">循环直至满足用户初始输入</text>
+
+  <line x1="895" y1="146" x2="895" y2="320" stroke="#64748b" stroke-width="2" marker-end="url(#arA)"/>
+  <rect x="820" y="320" width="160" height="46" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="900" y="348" text-anchor="middle" font-size="13" font-weight="800" fill="#15803d">输出（答案/代办）</text>
+
+  <!-- 上下文工程提示 -->
+  <rect x="40" y="186" width="340" height="54" rx="10" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="210" y="208" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">上下文工程（非提示词工程）</text>
+  <text x="210" y="228" text-anchor="middle" font-size="11" fill="#334155">不一股脑怼进 prompt，用 template 分块处理</text>
+
+  <!-- 工程优化层 -->
+  <rect x="40" y="320" width="700" height="110" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="390" y="346" text-anchor="middle" font-size="14" font-weight="800" fill="#0369a1">工程优化（让简历更进一步）</text>
+  <rect x="60" y="360" width="205" height="56" rx="10" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="162" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">工具调用重试</text>
+  <text x="162" y="402" text-anchor="middle" font-size="10.5" fill="#64748b">失败自动重试/降级</text>
+  <rect x="285" y="360" width="205" height="56" rx="10" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="387" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">结果缓存</text>
+  <text x="387" y="402" text-anchor="middle" font-size="10.5" fill="#64748b">降延迟省 token</text>
+  <rect x="510" y="360" width="210" height="56" rx="10" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="615" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">反思轮次控制</text>
+  <text x="615" y="402" text-anchor="middle" font-size="10.5" fill="#64748b">防无限循环</text>
+  <text x="390" y="424" text-anchor="middle" font-size="11" fill="#334155">端到端准确率 = 各模块准确率相乘（如 0.95 × 0.95）</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <rect width="980" height="360" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">记忆的三种类型（来自 Memory 综述框架）</text>
+  <text x="490" y="58" text-anchor="middle" font-size="13" fill="#64748b">短时 / 长时 / 关系 —— 对应"当前对话、跨会话知识、实体图谱"三套存储</text>
+
+  <!-- Working -->
+  <rect x="40" y="90" width="290" height="240" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="40" y="90" width="290" height="46" rx="14" fill="#dbeafe"/>
+  <rect x="40" y="118" width="290" height="18" fill="#dbeafe"/>
+  <text x="185" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#1e40af">Working 工作记忆</text>
+  <text x="185" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">短期 · 易失</text>
+  <text x="64" y="196" font-size="12.5" fill="#334155">• 即"上下文窗口"</text>
+  <text x="64" y="222" font-size="12.5" fill="#334155">• 实现：Redis 滑动窗口</text>
+  <text x="64" y="248" font-size="12.5" fill="#334155">• 仅当前对话可读</text>
+  <text x="64" y="274" font-size="12.5" fill="#334155">• 溢出 → 压缩进长期</text>
+  <text x="64" y="308" font-size="11.5" fill="#64748b">场景：本轮聊到一半，</text>
+  <text x="64" y="326" font-size="11.5" fill="#64748b">所有信息都在窗口里</text>
+
+  <!-- Persistent -->
+  <rect x="345" y="90" width="290" height="240" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="345" y="90" width="290" height="46" rx="14" fill="#fde68a"/>
+  <rect x="345" y="118" width="290" height="18" fill="#fde68a"/>
+  <text x="490" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#b45309">Persistent 持久记忆</text>
+  <text x="490" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">长期 · 跨会话</text>
+  <text x="369" y="196" font-size="12.5" fill="#334155">• 重要信息压缩存储</text>
+  <text x="369" y="222" font-size="12.5" fill="#334155">• 实现：Milvus 向量库</text>
+  <text x="369" y="248" font-size="12.5" fill="#334155">• 混合检索（向量+关键词）</text>
+  <text x="369" y="274" font-size="12.5" fill="#334155">• 随时召回进上下文</text>
+  <text x="369" y="308" font-size="11.5" fill="#64748b">场景：用户上月说"想看</text>
+  <text x="369" y="326" font-size="11.5" fill="#64748b">浦东的盘"，这次还记得</text>
+
+  <!-- Link -->
+  <rect x="650" y="90" width="290" height="240" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="650" y="90" width="290" height="46" rx="14" fill="#f1f5f9"/>
+  <rect x="650" y="118" width="290" height="18" fill="#f1f5f9"/>
+  <text x="795" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#334155">Link 链接记忆</text>
+  <text x="795" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">关系 · 图谱</text>
+  <text x="674" y="196" font-size="12.5" fill="#334155">• 引入人的先验知识</text>
+  <text x="674" y="222" font-size="12.5" fill="#334155">• 实现：知识图谱</text>
+  <text x="674" y="248" font-size="12.5" fill="#334155">• 实体关系连接</text>
+  <text x="674" y="274" font-size="12.5" fill="#334155">• 多跳召回（GraphRAG）</text>
+  <text x="674" y="308" font-size="11.5" fill="#64748b">场景：召回"同事在谷歌"，</text>
+  <text x="674" y="326" font-size="11.5" fill="#64748b">顺带推出"本人也在谷歌"</text>
+</svg>

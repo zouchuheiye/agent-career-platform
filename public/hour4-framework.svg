@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="980" height="460" fill="#f8fafc"/>
+  <text x="490" y="32" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">三个 Agent 框架怎么选？</text>
+  <text x="490" y="56" text-anchor="middle" font-size="13" fill="#64748b">理解底层原理后，框架只是"顺手的工具"——按需选型，别被框架绑架</text>
+
+  <!-- LangChain -->
+  <rect x="40" y="90" width="280" height="330" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="40" y="90" width="280" height="48" rx="14" fill="#f1f5f9"/>
+  <rect x="40" y="120" width="280" height="18" fill="#f1f5f9"/>
+  <text x="180" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#334155">LangChain</text>
+  <text x="180" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">✓ 适合简单线性链</text>
+  <text x="64" y="196" font-size="12.5" fill="#334155">• 搭简单线性链条</text>
+  <text x="64" y="222" font-size="12.5" fill="#334155">• 支持并发、工业部署</text>
+  <text x="64" y="248" font-size="12.5" fill="#334155">• 为适配场景层层封装</text>
+  <text x="64" y="274" font-size="12.5" fill="#334155">• 系统冗余、引入额外库</text>
+  <text x="64" y="312" font-size="12.5" fill="#dc2626">✗ 复杂有环工作流</text>
+  <text x="64" y="338" font-size="12.5" fill="#dc2626">  不好表达</text>
+  <text x="64" y="378" font-size="12" fill="#64748b">一句话：快速测一个</text>
+  <text x="64" y="398" font-size="12" fill="#64748b">线性链路时用它</text>
+
+  <!-- LangGraph -->
+  <rect x="350" y="90" width="280" height="330" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="350" y="90" width="280" height="48" rx="14" fill="#dbeafe"/>
+  <rect x="350" y="120" width="280" height="18" fill="#dbeafe"/>
+  <text x="490" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#1e40af">LangGraph ⭐</text>
+  <text x="490" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">✓ 本课主框架</text>
+  <text x="374" y="196" font-size="12.5" fill="#1e40af">• 图结构编排（State/</text>
+  <text x="374" y="216" font-size="12.5" fill="#1e40af">  Node/Edge/Graph）</text>
+  <text x="374" y="242" font-size="12.5" fill="#1e40af">• 原生支持循环/条件分支</text>
+  <text x="374" y="268" font-size="12.5" fill="#1e40af">• 完整状态管理</text>
+  <text x="374" y="294" font-size="12.5" fill="#1e40af">• 可测试（langfuse）</text>
+  <text x="374" y="320" font-size="12.5" fill="#1e40af">• 异步协程、人机协作</text>
+  <text x="374" y="360" font-size="12" fill="#64748b">一句话：复杂图结构</text>
+  <text x="374" y="380" font-size="12" fill="#64748b">agent 应用用它</text>
+
+  <!-- Dify -->
+  <rect x="660" y="90" width="280" height="330" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="660" y="90" width="280" height="48" rx="14" fill="#f1f5f9"/>
+  <rect x="660" y="120" width="280" height="18" fill="#f1f5f9"/>
+  <text x="800" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#334155">Dify</text>
+  <text x="800" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">✓ 产品运营搭流程</text>
+  <text x="684" y="196" font-size="12.5" fill="#334155">• 可视化拖拽工作流</text>
+  <text x="684" y="222" font-size="12.5" fill="#334155">• 上手快、非程序员友好</text>
+  <text x="684" y="248" font-size="12.5" fill="#334155">• 开源版基于 Flask</text>
+  <text x="684" y="274" font-size="12.5" fill="#dc2626">✗ 有向无环图(DAG)</text>
+  <text x="684" y="300" font-size="12.5" fill="#dc2626">  不支持决策循环</text>
+  <text x="684" y="326" font-size="12.5" fill="#dc2626">✗ 不支持并发</text>
+  <text x="684" y="364" font-size="12" fill="#64748b">一句话：运营搭简单</text>
+  <text x="684" y="384" font-size="12" fill="#64748b">流程用它</text>
+
+  <text x="490" y="448" text-anchor="middle" font-size="12.5" fill="#64748b">选型口诀：<tspan font-weight="700" fill="#1e40af">线性测试用 LangChain，复杂 agent 用 LangGraph，运营搭流程用 Dify</tspan></text>
+</svg>

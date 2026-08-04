@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="640" fill="#f8fafc"/>
+
+  <!-- 顶部标语 -->
+  <text x="480" y="28" text-anchor="middle" font-size="14" font-style="italic" fill="#64748b">“把无状态的一次次交互，变成持续演进的对话”</text>
+
+  <!-- Memory Module -->
+  <rect x="330" y="48" width="300" height="100" rx="10" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="480" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d">记忆模块</text>
+  <rect x="360" y="92" width="110" height="42" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1"/>
+  <text x="415" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#14532d">记忆提取器</text>
+  <rect x="490" y="92" width="110" height="42" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1"/>
+  <text x="545" y="118" text-anchor="middle" font-size="14" font-weight="600" fill="#14532d">记忆检索器</text>
+
+  <!-- Agent Core -->
+  <rect x="330" y="188" width="300" height="140" rx="10" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="480" y="220" text-anchor="middle" font-size="20" font-weight="700" fill="#14532d">Agent 核心</text>
+  <text x="480" y="242" text-anchor="middle" font-size="13" fill="#14532d">(LLM + 增强提示)</text>
+  <text x="360" y="270" text-anchor="start" font-size="13" fill="#14532d">• 理解用户意图</text>
+  <text x="360" y="292" text-anchor="start" font-size="13" fill="#14532d">• 集成记忆上下文</text>
+  <text x="360" y="314" text-anchor="start" font-size="13" fill="#14532d">• 生成响应决策</text>
+
+  <!-- User Request -->
+  <rect x="55" y="238" width="130" height="74" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="120" y="270" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">用户请求</text>
+
+  <!-- Planning Module -->
+  <rect x="775" y="238" width="130" height="74" rx="10" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="840" y="270" text-anchor="middle" font-size="16" font-weight="700" fill="#14532d">规划模块</text>
+
+  <!-- Tool(s) -->
+  <rect x="330" y="420" width="300" height="84" rx="10" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="480" y="452" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d">工具</text>
+  <text x="480" y="480" text-anchor="middle" font-size="13" fill="#14532d">APIs | 函数 | 数据库 | 服务</text>
+
+  <!-- Memory System Details -->
+  <rect x="55" y="530" width="260" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="75" y="555" text-anchor="start" font-size="14" font-weight="700" fill="#1e293b">记忆系统说明</text>
+  <text x="75" y="580" text-anchor="start" font-size="12" fill="#475569">1. 记忆存储：用户偏好、对话历史、任务上下文</text>
+  <text x="75" y="600" text-anchor="start" font-size="12" fill="#475569">2. 记忆处理：提取关键信息、选择性检索、上下文增强</text>
+
+  <!-- Workflow Process -->
+  <rect x="645" y="530" width="260" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="665" y="555" text-anchor="start" font-size="14" font-weight="700" fill="#1e293b">工作流程</text>
+  <text x="665" y="580" text-anchor="start" font-size="12" fill="#475569">1. 用户发送请求 → 2. 检索相关记忆</text>
+  <text x="665" y="600" text-anchor="start" font-size="12" fill="#475569">3. 结合上下文处理 → 4. 规划并执行动作</text>
+  <text x="665" y="620" text-anchor="start" font-size="12" fill="#475569">5. 存储新信息</text>
+
+  <!-- 连线 -->
+  <!-- User Request ↔ Agent Core -->
+  <line x1="185" y1="265" x2="330" y2="265" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="330" y1="285" x2="185" y2="285" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="258" y="260" text-anchor="middle" font-size="12" fill="#64748b">查询</text>
+  <text x="258" y="300" text-anchor="middle" font-size="12" fill="#64748b">响应</text>
+
+  <!-- Agent Core ↔ Memory Module -->
+  <line x1="480" y1="188" x2="480" y2="148" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="480" y1="148" x2="480" y2="188" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="570" y="172" text-anchor="middle" font-size="12" fill="#64748b">存储 / 检索上下文</text>
+
+  <!-- Agent Core ↔ Planning Module -->
+  <line x1="630" y1="260" x2="775" y2="260" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="775" y1="290" x2="630" y2="290" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="703" y="255" text-anchor="middle" font-size="12" fill="#64748b">任务</text>
+  <text x="703" y="305" text-anchor="middle" font-size="12" fill="#64748b">策略</text>
+
+  <!-- Agent Core ↔ Tool(s) -->
+  <line x1="480" y1="328" x2="480" y2="420" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="480" y1="420" x2="480" y2="328" stroke="#64748b" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="520" y="378" text-anchor="start" font-size="12" fill="#64748b">执行</text>
+</svg>

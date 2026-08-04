@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <rect width="980" height="440" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">好简历的打分梯度（大厂面试官视角）</text>
+  <text x="490" y="58" text-anchor="middle" font-size="13" fill="#64748b">1 分极差 → 5 分优秀；多数能面试的简历卡在 3 分，差的是"算法优化 + 量化 + 系统性"</text>
+
+  <g font-size="12" fill="#334155">
+    <!-- 1分 -->
+    <rect x="40" y="86" width="170" height="120" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <text x="125" y="116" text-anchor="middle" font-size="22" font-weight="800" fill="#b91c1c">1 分</text>
+    <text x="125" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">极差·不相关</text>
+    <text x="125" y="164" text-anchor="middle" font-size="10.5" fill="#334155">CNN / 乳腺癌分级</text>
+    <text x="125" y="182" text-anchor="middle" font-size="10.5" fill="#334155">与大模型岗完全无关</text>
+    <text x="125" y="200" text-anchor="middle" font-size="10.5" fill="#334155">像课程作业</text>
+
+    <!-- 2.5分 -->
+    <rect x="230" y="86" width="170" height="120" rx="12" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+    <text x="315" y="116" text-anchor="middle" font-size="22" font-weight="800" fill="#b45309">2.5 分</text>
+    <text x="315" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">有点差</text>
+    <text x="315" y="164" text-anchor="middle" font-size="10.5" fill="#334155">法律文书审核 agent</text>
+    <text x="315" y="182" text-anchor="middle" font-size="10.5" fill="#334155">有应用效果</text>
+    <text x="315" y="200" text-anchor="middle" font-size="10.5" fill="#334155">缺技术细节/优化</text>
+
+    <!-- 3分 -->
+    <rect x="420" y="86" width="170" height="120" rx="12" fill="#fefce8" stroke="#eab308" stroke-width="2"/>
+    <text x="505" y="116" text-anchor="middle" font-size="22" font-weight="800" fill="#a16207">3 分</text>
+    <text x="505" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#a16207">能拿面试</text>
+    <text x="505" y="164" text-anchor="middle" font-size="10.5" fill="#334155">RAG 工业问答 / 千问旅行</text>
+    <text x="505" y="182" text-anchor="middle" font-size="10.5" fill="#334155">缺算法优化/实现细节</text>
+    <text x="505" y="200" text-anchor="middle" font-size="10.5" fill="#334155">难拿到 offer</text>
+
+    <!-- 4分 -->
+    <rect x="610" y="86" width="170" height="120" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+    <text x="695" y="116" text-anchor="middle" font-size="22" font-weight="800" fill="#15803d">4 分</text>
+    <text x="695" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">良好</text>
+    <text x="695" y="164" text-anchor="middle" font-size="10.5" fill="#334155">有优化点+量化</text>
+    <text x="695" y="182" text-anchor="middle" font-size="10.5" fill="#334155">系统性设计思路</text>
+    <text x="695" y="200" text-anchor="middle" font-size="10.5" fill="#334155">较稳进 offer</text>
+
+    <!-- 5分 -->
+    <rect x="800" y="86" width="140" height="120" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="870" y="116" text-anchor="middle" font-size="22" font-weight="800" fill="#1e40af">5 分</text>
+    <text x="870" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">优秀</text>
+    <text x="870" y="164" text-anchor="middle" font-size="10.5" fill="#334155">业务深度结合</text>
+    <text x="870" y="182" text-anchor="middle" font-size="10.5" fill="#334155">data agent / 工程化</text>
+    <text x="870" y="200" text-anchor="middle" font-size="10.5" fill="#334155">眼前一亮</text>
+  </g>
+
+  <!-- 核心 4 点 -->
+  <rect x="40" y="232" width="900" height="150" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="490" y="260" text-anchor="middle" font-size="14" font-weight="800" fill="#0f172a">大模型算法简历的"四件套"（每个 bullet 都该有）</text>
+  <g font-size="12" fill="#334155">
+    <rect x="64" y="278" width="410" height="42" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/><text x="269" y="304" text-anchor="middle">① 算法：用了什么技术解决什么问题</text>
+    <rect x="506" y="278" width="410" height="42" rx="8" fill="#fff7ed" stroke="#f59e0b" stroke-width="1"/><text x="711" y="304" text-anchor="middle">② 原因：为什么要用它（场景痛点）</text>
+    <rect x="64" y="330" width="410" height="42" rx="8" fill="#fef3c7" stroke="#eab308" stroke-width="1"/><text x="269" y="356" text-anchor="middle">③ 实现：具体怎么做的（细节/模块）</text>
+    <rect x="506" y="330" width="410" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/><text x="711" y="356" text-anchor="middle">④ 评估：量化指标（Recall/准确率/提升%）</text>
+  </g>
+
+  <text x="490" y="412" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">综合雷区：业务背景不对齐 · 逻辑虚假 · 无量化指标 · 层次混乱 · 时间顺序错</text>
+</svg>

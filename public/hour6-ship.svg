@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arrS" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="520" fill="#f8fafc"/>
+  <text x="500" y="34" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">工程化交付：三容器 · SSE 流式 · 检查点</text>
+  <text x="500" y="58" text-anchor="middle" font-size="13" fill="#64748b">同一 Docker 网络内直连通信；服务器→客户端用 SSE 实时推送；断点可续研</text>
+
+  <!-- Docker network -->
+  <rect x="60" y="80" width="880" height="170" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="500" y="104" text-anchor="middle" font-size="13.5" font-weight="800" fill="#6d28d9">Docker 网络（industry-network，容器间直连名字，免端口暴露）</text>
+
+  <rect x="110" y="120" width="240" height="110" rx="12" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="230" y="150" text-anchor="middle" font-size="14" font-weight="800" fill="#0369a1">PostgreSQL</text>
+  <text x="230" y="174" text-anchor="middle" font-size="11" fill="#334155">12 张表 · JSONB</text>
+  <text x="230" y="194" text-anchor="middle" font-size="11" fill="#334155">鉴权/会话/行业资讯</text>
+  <text x="230" y="214" text-anchor="middle" font-size="10.5" fill="#64748b">多智能体状态存储</text>
+
+  <rect x="380" y="120" width="240" height="110" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="500" y="150" text-anchor="middle" font-size="14" font-weight="800" fill="#15803d">Redis</text>
+  <text x="500" y="174" text-anchor="middle" font-size="11" fill="#334155">短时记忆 · 检查点</text>
+  <text x="500" y="194" text-anchor="middle" font-size="11" fill="#334155">SSE 进度缓冲</text>
+  <text x="500" y="214" text-anchor="middle" font-size="10.5" fill="#64748b">定时任务状态</text>
+
+  <rect x="650" y="120" width="240" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="770" y="150" text-anchor="middle" font-size="14" font-weight="800" fill="#1e40af">Milvus</text>
+  <text x="770" y="174" text-anchor="middle" font-size="11" fill="#334155">知识库向量</text>
+  <text x="770" y="194" text-anchor="middle" font-size="11" fill="#334155">混合检索</text>
+  <text x="770" y="214" text-anchor="middle" font-size="10.5" fill="#64748b">GPU 加速</text>
+
+  <!-- SSE flow -->
+  <rect x="60" y="278" width="420" height="150" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+  <text x="270" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#b45309">SSE 流式推送（不用 WebSocket）</text>
+  <text x="270" y="328" text-anchor="middle" font-size="11.5" fill="#334155">场景是"服务器→客户端通知"，单向足矣</text>
+  <g font-size="10.5" fill="#475569">
+    <rect x="80" y="340" width="120" height="28" rx="8" fill="#fef3c7"/><text x="140" y="358" text-anchor="middle">研究大纲开始</text>
+    <rect x="214" y="340" width="120" height="28" rx="8" fill="#fef3c7"/><text x="274" y="358" text-anchor="middle">搜索进度 N%</text>
+    <rect x="348" y="340" width="116" height="28" rx="8" fill="#fef3c7"/><text x="406" y="358" text-anchor="middle">增量结果</text>
+    <rect x="80" y="378" width="120" height="28" rx="8" fill="#fef3c7"/><text x="140" y="396" text-anchor="middle">洞察观察</text>
+    <rect x="214" y="378" width="120" height="28" rx="8" fill="#fef3c7"/><text x="274" y="396" text-anchor="middle">思考过程</text>
+    <rect x="348" y="378" width="116" height="28" rx="8" fill="#fef3c7"/><text x="406" y="396" text-anchor="middle">完成状态</text>
+  </g>
+  <text x="270" y="416" text-anchor="middle" font-size="10.5" fill="#64748b">一次研究约 32 次 SSE 事件</text>
+
+  <!-- checkpoint -->
+  <rect x="520" y="278" width="420" height="150" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="730" y="304" text-anchor="middle" font-size="14" font-weight="800" fill="#0369a1">检查点恢复（断点续研）</text>
+  <text x="730" y="328" text-anchor="middle" font-size="11.5" fill="#334155">plan/research/analysis/write 后自动存档</text>
+  <g font-size="11" fill="#334155">
+    <rect x="540" y="340" width="180" height="30" rx="8" fill="#e0f2fe"/><text x="630" y="360" text-anchor="middle">打开前端→查 DB 检查点</text>
+    <rect x="740" y="340" width="180" height="30" rx="8" fill="#e0f2fe"/><text x="830" y="360" text-anchor="middle">有→恢复 UI 状态</text>
+    <rect x="540" y="380" width="180" height="30" rx="8" fill="#e0f2fe"/><text x="630" y="400" text-anchor="middle">无→从初始状态开始</text>
+    <rect x="740" y="380" width="180" height="30" rx="8" fill="#e0f2fe"/><text x="830" y="400" text-anchor="middle">run_simplified 恢复</text>
+  </g>
+  <text x="730" y="418" text-anchor="middle" font-size="10.5" fill="#64748b">性能优化：并发 / 异步 LLM / 并行搜索 / 缓存</text>
+
+  <!-- arrows -->
+  <line x1="500" y1="155" x2="498" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrS)"/>
+  <line x1="270" y1="428" x2="270" y2="450" stroke="#64748b" stroke-width="2" marker-end="url(#arrS)"/>
+  <line x1="730" y1="428" x2="730" y2="450" stroke="#64748b" stroke-width="2" marker-end="url(#arrS)"/>
+
+  <!-- deploy -->
+  <rect x="300" y="452" width="400" height="48" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="500" y="482" text-anchor="middle" font-size="14" font-weight="800" fill="#15803d">交付：docker compose up -d → 可演示 Demo</text>
+</svg>
